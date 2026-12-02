@@ -5,23 +5,23 @@ class DevoCli < Formula
 
   on_macos do
     on_arm do
-      url "https://cdn.devolutions.net/download/devo-cli-osx-arm64-2026.3.3.0.tar.gz"
-      sha256 "3745bf55faf98af75b58446d595cb49cea8a546458037f1c32721a075f62f324"
+      url "https://cdn.devolutions.net/download/devo-cli-osx-arm64-2026.3.4.0.tar.gz"
+      sha256 "8d20145cd214e910c996f27476530ed77b7751f65f05a8f50ef76d41f8e2a80a"
     end
     on_intel do
-      url "https://cdn.devolutions.net/download/devo-cli-osx-x64-2026.3.3.0.tar.gz"
-      sha256 "59f9c78bc1073e963b0f24dbfaf88fd67b8427a85bddb8e37dd194bcd5dea840"
+      url "https://cdn.devolutions.net/download/devo-cli-osx-x64-2026.3.4.0.tar.gz"
+      sha256 "39713e8fac305c79d6ce32796a2c82fd3bf132ed4f76fc750d3accf8b5b801d7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://cdn.devolutions.net/download/devo-cli-linux-arm64-2026.3.3.0.tar.gz"
-      sha256 "11bc3f0f98c9fb52d99df668cedc21009df6f2e210ea9573ed2cd31bebdad1f9"
+      url "https://cdn.devolutions.net/download/devo-cli-linux-arm64-2026.3.4.0.tar.gz"
+      sha256 "e80a2d85f4fe88facac0e738a06cc19da410c60c3caaa56cd4181bce75395b36"
     end
     on_intel do
-      url "https://cdn.devolutions.net/download/devo-cli-linux-x64-2026.3.3.0.tar.gz"
-      sha256 "0a0cc7bef7b9c65d912faee7811a69942713969653bf8f104611a419367c750c"
+      url "https://cdn.devolutions.net/download/devo-cli-linux-x64-2026.3.4.0.tar.gz"
+      sha256 "67866a8d6c93d18a2f67a0e97f3065b4a807126bae9b99f5c36e89e524c4dabb"
     end
   end
 
